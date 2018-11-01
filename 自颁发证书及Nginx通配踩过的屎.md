@@ -44,9 +44,11 @@
 3、生成server.crt
 > openssl x509 -req -sha256 -days 3650 -in server.csr -CA ca.crt -CAkey server.key -CAcreateserial -out server.crt -extfile /etc/pki/tls/openssl.fofo.cnf -extensions v3_req
 
+4、查看证书
+> $openssl x509 -text -noout -in server.crt
 
 
-
-
+***
+hello
 
 
