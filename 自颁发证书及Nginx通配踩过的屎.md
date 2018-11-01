@@ -17,13 +17,9 @@
 首先我们将 openssl 的配置文件复制一份作临时使用，CentOS6 中 openssl 的配置文件在 /etc/pki/tls/openssl.cnf，假如配置为/etc/pki/tls/openssl.fofo.cnf
 
 关键需修改配置文件中的以下几个参数：
-1、打开注释req_extetions = v3_req
-> 2、[ v3_req ]
-# Extensions to add to a certificate request
-
-basicConstraints = CA:FALSE
-keyUsage = nonRepudiation, digitalSignature, keyEncipherment
-subjectAltName = @alt_names
+> 1、打开注释req_extetions = v3_req
+> 2、subjectAltName = @alt_names
+> 3、
 
 
 
