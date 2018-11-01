@@ -8,9 +8,7 @@
 
 3、由于是多域名，请好好研读一下正则表达式规则。
 
-        
-
-server {
+        server {
 
         listen  443;
         server_name ~^(.+)\.(ttt|yyy|xxx)\.com(\.cn)?$ ;
