@@ -9,4 +9,4 @@
 如google.com的证书:
 ![](http://liaoph.com/img/in-post/openssl-san/youtube-ssl.png)
 ![](http://liaoph.com/img/in-post/openssl-san/youtube-san-1.png)
-> _common name 中定义的域名必须要出现在subject alertnative name中，如*.google.com_
+> _**common name 中定义的域名必须要出现在subject alertnative name中，如*.google.com**_
