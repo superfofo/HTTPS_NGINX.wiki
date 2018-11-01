@@ -6,9 +6,9 @@
 
 2、证书的配置可架构在nginx上，无需让resin启动两个端口。
 
-3、由于是多域名，请好好研读一下正则表达式规则。
+3、由于是多域名，请好好研读一下正则表达式规则。获取二级域名$1作为跳转resin的输入参数，跳转nginx后不同的resin_server
 
-        server {
+      server {
 
         listen  443;
         server_name ~^(.+)\.(ttt|yyy|xxx)\.com(\.cn)?$ ;
